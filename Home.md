@@ -1,0 +1,10 @@
+### Proyecto Credito bancario
+Esta aplicación se construye para simular un crédito bancario.
+
+La aplicación es versión Stand-alone que simula el crédito bancario de un usuario. 
+
+| Requerimientos | Versión |
+|------|-----|
+| JDK |1.8 o superior|
+| Base de datos |SqLite|
+
