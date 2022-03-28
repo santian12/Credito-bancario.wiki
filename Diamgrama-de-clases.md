@@ -1,0 +1,1 @@
+![](https://emekate.co/santiago/wp-content/uploads/2022/03/Untitled-Diagram.drawio.png)
