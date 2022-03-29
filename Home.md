@@ -1,5 +1,5 @@
 ### Proyecto Credito bancario
-Esta aplicación se construye para simular un crédito bancario.
+Esta aplicación se construye para simular un crédito bancario solicitado por el usuario.
 
 La aplicación es versión Stand-alone que simula el crédito bancario de un usuario. 
 
