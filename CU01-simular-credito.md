@@ -5,14 +5,13 @@
 | -----| ---- |
 | Autor | Santiago Muñoz - 17/03/2022 |
 | Nombre | Simular Crédito|
-| Descripción | Simular un crédito con los datos de nombre, identificación y dinero que desea solicitar el usuario
+| Descripción | Simular un crédito con los datos de nombre, identificación y dinero que desea solicitar el usuario para conocer el valor de las cuotas que debe pagar el usuario según la cantidad una cantidad de tiempo y una tasa de interes
 | Datos entrada| Numero de identificación, nombres y dinero que desea solicitar|
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]()|
 
 ## Flujo
 
