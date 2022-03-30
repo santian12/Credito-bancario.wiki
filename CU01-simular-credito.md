@@ -17,9 +17,9 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | |
+| 1. Registrar los datos de entrada|  |
+| 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| |4. Validar si los datos, número de identificación y el dinero a solicitar sean positivos |
 | | |
 | | |
 | ||
