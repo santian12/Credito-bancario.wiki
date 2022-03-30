@@ -20,9 +20,7 @@
 | 1. Registrar los datos de entrada|  |
 | 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | |4. Validar si los datos, número de identificación y el dinero a solicitar sean positivos |
-| | |
-| | |
-| ||
+
 
 ## Excepciones
 
@@ -30,6 +28,6 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de solicitar credito|
+|  | 3.3. Volver a la pantalla de solicitar crédito|
 
   
