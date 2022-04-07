@@ -1,1 +1,1 @@
-![](https://emekate.co/santiago/wp-content/uploads/2022/03/Untitled-Diagram.drawio-1.png)
+![](https://github.com/santian12/Credito-bancario/blob/main/Untitled%20Diagram.drawio.png)
