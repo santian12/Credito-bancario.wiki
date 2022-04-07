@@ -1,1 +1,1 @@
-![](https://github.com/santian12/Credito-bancario/blob/main/Untitled%20Diagram.drawio.png)
+![](https://raw.githubusercontent.com/santian12/Credito-bancario/main/Untitled%20Diagram.drawio.png)
