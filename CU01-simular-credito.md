@@ -5,8 +5,8 @@
 | -----| ---- |
 | Autor | Santiago Muñoz - 17/03/2022 |
 | Nombre | Simular Crédito|
-| Descripción | Simular un crédito con los datos de nombre, identificación y dinero que desea solicitar el usuario para conocer el valor de las cuotas que debe pagar el usuario según la cantidad una cantidad de tiempo y una tasa de interes
-| Datos entrada| Numero de identificación, nombres y dinero que desea solicitar, todos son obligatorios|
+| Descripción | Simular un crédito con los datos de nombre, identificación, dinero que desea solicitar el usuario y cantidad meses a pagar para conocer el valor de las cuotas que debe pagar el usuario según la cantidad, una cantidad de tiempo y una tasa de interés
+| Datos entrada| Número de identificación, nombres, dinero que desea solicitar y meses en que va a pagar el credito, todos son obligatorios|
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
