@@ -1,0 +1,32 @@
+### Almacenar un destino de viaje
+## Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Santiago Muñoz - 17/03/2022 |
+| Nombre | Guardar datos|
+| Descripción |Guardar los datos registrados en los usuarios|
+| Datos salida| N/A |
+| Actor | usuario |
+| Requerimiento  base  | RQ01|
+| Precondiciones  | N/A|
+| Postcondiciones | N/A |
+| Mockup| ![mockupmedicos](https://emekate.co/santiago/wp-content/uploads/2022/03/Captura-de-pantalla-2022-03-29-223853.png)|
+
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Registrar los datos de entrada|  |
+| 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| |4. Validar si los datos, número de identificación y el dinero a solicitar sean positivos |
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de solicitar crédito|
