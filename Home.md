@@ -4,7 +4,7 @@ Según el número de meses en el que se va a pagar el crédito varía la tasa de
 
 
 
-El programa requiere Nombre, documento de identidad y dinero que desea que se le preste al usuario
+El programa requiere Nombre, documento de identidad, dinero que desea que se le preste al usuario y el plazo en meses en que va a apagar el usuario
 
 | Requerimientos | Versión |
 |------|-----|
