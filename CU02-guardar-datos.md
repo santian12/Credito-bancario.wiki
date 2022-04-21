@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos](https://emekate.co/santiago/wp-content/uploads/2022/03/Captura-de-pantalla-2022-03-29-223853.png)|
+| Mockup| ![mockupmedicos](https://emekate.co/santiago/wp-content/uploads/2022/04/Anotacion-2022-04-21-002905.png)|
 
 
 ## Flujo
