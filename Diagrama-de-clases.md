@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/16STmfduZYkW7RHpJRJhlkZZgsP7fMUg-/view?usp=sharing)
+![](https://emekate.co/santiago/wp-content/uploads/2022/05/Copia-de-Untitled-Diagram.jpg)
