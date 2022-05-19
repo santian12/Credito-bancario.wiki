@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Santiago Muñoz - 17/03/2022 |
+| Autor | Santiago Muñoz - 19/05/2022 |
 | Nombre | Pagar Crédito|
 | Descripción | Permitir al usuario pagar las cuotas del crédito guardado descontando el valor de la deuda mes a mes|
 | Datos salida| N/A |
