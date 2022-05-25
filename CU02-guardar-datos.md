@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos](https://emekate.co/santiago/wp-content/uploads/2022/04/Anotacion-2022-04-21-002905.png)|
+| Mockup| ![mockupmedicos](https://emekate.co/santiago/wp-content/uploads/2022/05/Captura-de-pantalla-2022-05-25-091156.png)|
 
 
 ## Flujo
@@ -19,8 +19,10 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos de entrada|  |
-| 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| |4. Validar si los datos, número de identificación y el dinero a solicitar sean positivos |
+| 2. Hacer clic sobre botón "Simular"| 3. Validar que los datos no estén vacíos  |
+| |4. Validar si los datos, número de identificación y el dinero a solicitar sean positivos y numéricos |
+
+
 
 
 
