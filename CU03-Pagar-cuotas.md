@@ -5,22 +5,23 @@
 | -----| ---- |
 | Autor | Santiago Muñoz - 19/05/2022 |
 | Nombre | Pagar Crédito|
-| Descripción | Permitir al usuario pagar las cuotas del crédito guardado descontando el valor de la deuda mes a mes|
+| Descripción | Permitir al usuario pagar el crédito simulado mes a mes descontando su saldo pendiente|
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup|![captura](https://user-images.githubusercontent.com/43630056/169355218-dcab150d-d03b-46a4-b5d1-c9b7a689fb9c.PNG)|
+| Mockup|![captura](https://emekate.co/santiago/wp-content/uploads/2022/05/Captura-de-pantalla-2022-05-25-092000.png)|
 
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Seleccionar que cuota va pagar   |  |
+| 1. Digita el numero de documento   |  |
 | 2. Hacer clic en pagar | 3. Validar que los datos no estén vacíos  |
-| |4. Validar si el numero del pago sea un numero positivo |
+| |4. Validar que el numero de documento este registrado |
+
 
 
 ## Excepciones
@@ -28,7 +29,7 @@
 | Paso | Solución|
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de solicitar crédito|
+|  | 3.2. Mensaje en pantalla "Numero de documento no registrado"|
+|  | 3.3. Volver a la pantalla de simular crédito|
 
   
