@@ -19,9 +19,10 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digita el numero de documento   |  |
-| 2. Hacer clic en pagar | 3. Validar que los datos no estén vacíos  |
+| 2. Hacer clic en pagar |  3. Validar que los datos no estén vacíos  |
 | |4. Validar que el numero de documento este registrado |
-
+| |5. Mostar tabla con datos del crédito |
+| 3.Dar clic en el botón pagar|6. Mostar Mensaje de dato confirmado y tabal con el saldo pendiente |
 
 
 ## Excepciones
