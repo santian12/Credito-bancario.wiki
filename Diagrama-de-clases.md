@@ -1,1 +1,1 @@
-![](https://emekate.co/santiago/wp-content/uploads/2022/05/Copia-de-Untitled-Diagram.jpg)
+![](https://emekate.co/santiago/wp-content/uploads/2022/05/Untitled-Diagram.drawio.png)
